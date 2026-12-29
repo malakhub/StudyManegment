@@ -18,6 +18,7 @@ A console-based C++ application designed to help university students organize th
 ## 🗂️ Features
 
 ### 🔐 Authentication (Basmala Adel)
+- Home page and login page
 - User registration and login with username/password
 - Change password functionality
 - Forgot password recovery
@@ -42,7 +43,7 @@ A console-based C++ application designed to help university students organize th
 - Real-time countdown timer in the terminal
 - Sessions are saved and linked to user profiles
 
-### 📊 Statistics & Reports
+### 📊 Statistics & Reports (Basmala Adel & Malak Medhat)
 - Task completion rate with a progress bar
 - Subject-wise task analysis
 - Study time report broken down by subject
